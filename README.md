@@ -9,7 +9,7 @@ Tech-Athon 2026 · Team VoxMind
 
 
 
-This repository is a mirror of the main project hosted at:
+ℹ️ This repository is a mirror of the main project hosted at:
 https://github.com/VOXMIND1/AI_CyberBullying_Detection
 
 All active development happens in the organization repository.
